@@ -8,7 +8,7 @@ on:
 jobs:
   archive-batch:
     name: Archive batch
-    uses: palewire/news-homepages-runner/.github/workflows/reusable-archive-batch.yaml@main
+    uses: news-homepages/news-homepages-runner/.github/workflows/reusable-archive-batch.yaml@main
     with:
       batch: 7
     secrets: inherit
