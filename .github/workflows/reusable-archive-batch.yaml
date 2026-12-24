@@ -32,6 +32,9 @@ jobs:
     continue-on-error: true
     strategy:
       fail-fast: false
+      # A batch fans out to about 30 jobs and a new batch starts every 30 minutes.
+      # Capping the fan-out leaves runner slots for the other jobs on this account.
+      max-parallel: 20
       matrix:
         source: ${{ fromJson(needs.sources.outputs.site-list) }}
     steps:
